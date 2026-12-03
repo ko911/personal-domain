@@ -47,3 +47,5 @@ DOMAIN-SUFFIX,returnyoutubedislikeapi.com
 # 谷歌
 DOMAIN-SUFFIX,content-autofill.googleapis.com
 DOMAIN-SUFFIX,installer.goplaycn.com
+# 魔法
+DOMAIN-SUFFIX,mf.xn--9swa.com
