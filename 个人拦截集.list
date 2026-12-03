@@ -52,7 +52,7 @@ IP-CIDR,154.215.111.226/32,no-resolve
 #DOMAIN-SUFFIX,mirror2.internetdownloadmanager.com
 #DOMAIN-SUFFIX,mirror3.internetdownloadmanager.com
 # 联通反诈
-DOMAIN-SUFFIX,wo.com.cn
+DOMAIN-SUFFIX,dm.wo.com.cn
 
 
 
